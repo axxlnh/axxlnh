@@ -25,7 +25,7 @@
 - 🌱 JavaScript를 학습하며 웹 인터랙션 역량을 키우고 있습니다.
 
 
-## WHAT I DO
+## 02 / WHAT I DO
 
 **디자인 의도를 살리면서, 사용하기 편한 화면을 만듭니다.**  
 화면을 구현하는 데서 끝내지 않고, 다양한 기기와 브라우저에서 의도대로 보이고 동작하는지 확인합니다.
@@ -47,7 +47,7 @@
 
 ---
 
-## 02 / TECH STACK
+## 03 / TECH STACK
 
 **Publishing**
 
@@ -65,7 +65,7 @@
 
 ---
 
-## 03 / CURRENTLY LEARNING
+## 04 / CURRENTLY LEARNING
 
 JavaScript를 학습하며 화면에 필요한 인터랙션을 직접 구현하는 연습을 하고 있습니다.
 
