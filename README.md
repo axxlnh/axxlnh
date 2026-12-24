@@ -77,4 +77,15 @@ JavaScript를 학습하며, 정적인 화면에 **사용자의 동작에 반응�
 
 
 
+---
+
+<div align="center">
+
+<p><strong>Thanks for stopping by.</strong></p>
+
+<p><sub>© 2026 Naya. All rights reserved.</sub></p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:18122B,100:5B21B6&amp;height=44" width="100%" alt="" />
+
+</div>
 
