@@ -1,4 +1,8 @@
-# NAYA.
+Hi, I'm Naya! 👋
+
+Web Designer & Frontend Publisher
+
+I create clean, accessible, and user-friendly web experiences.
 
 ### DESIGN · CODE · CREATE
 
@@ -9,6 +13,13 @@ Creating thoughtful designs and building meaningful web experiences.
 ---
 
 ### ABOUT ME
+🎨 Interested in UI/UX Design & Web Design
+
+💻 Working on Responsive Web Publishing
+
+🌱 Currently learning JavaScript
+
+✨ Always learning and building something new
 
 안녕하세요, Naya입니다.
 
